@@ -2,9 +2,7 @@
 
 # Frostseclusion’s Collected Essays
 
-> Literary criticism, social commentary, and a third category that has no name yet.
-
-This is not a blog, it’s a bookshelf. Posts live in separate repositories by theme; this repository only brings them together.
+Posts are kept in separate repositories by theme. This page gathers the published posts from each volume and lists them by date, with titles and summaries.
 
 ## Contents
 
@@ -32,9 +30,9 @@ This is not a blog, it’s a bookshelf. Posts live in separate repositories by t
 - `2026-06-25` [华语乐坛：听众并不无辜](https://github.com/frostseclusion/arts-criticism/blob/main/posts/mandopop-the-audience-is-not-blameless.md) — 华语乐坛很糟糕，幸好听众也是。
 - `2024-10-01` [现代人音乐审美自救办法](https://github.com/frostseclusion/arts-criticism/blob/main/posts/how-to-save-your-musical-taste.md) — 想拯救自己的审美，多少年都来得及。
 
-#### Social commentary (one post)
+#### Ramblings & Miscellany (one post)
 
-- `2025-06-01` [论我为什么不喜欢辩论赛——以及为什么私人辩论是更优解](https://github.com/frostseclusion/social-commentary/blob/main/posts/against-debate-competitions.md) — 在我高中毕业之前学校的辩论社解散了——我非常高兴。
+- `2025-06-01` [论我为什么不喜欢辩论赛——以及为什么私人辩论是更优解](https://github.com/frostseclusion/ramblings-miscellany/blob/main/posts/against-debate-competitions.md) — 在我高中毕业之前学校的辩论社解散了——我非常高兴。
 
 <!-- END:SHELF -->
 
@@ -43,7 +41,7 @@ This is not a blog, it’s a bookshelf. Posts live in separate repositories by t
 | Volume | Repository |
 | --- | --- |
 | Arts criticism | [arts-criticism](https://github.com/frostseclusion/arts-criticism) |
-| Social commentary | [social-commentary](https://github.com/frostseclusion/social-commentary) |
+| Ramblings & Miscellany | [ramblings-miscellany](https://github.com/frostseclusion/ramblings-miscellany) |
 
 ## How this page works
 

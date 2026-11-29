@@ -1,7 +1,6 @@
 {
   "site": {
     "title": "雪蘅的文集",
-    "subtitle": "文艺评论、社会评论，以及还没有名字的那一类",
     "baseUrl": "",
     "repo": "frostseclusion/essays",
     "author": "雪蘅",
@@ -134,8 +133,8 @@
       "repo": "frostseclusion/arts-criticism"
     },
     {
-      "source": "social-commentary",
-      "sourceName": "社会评论",
+      "source": "ramblings-miscellany",
+      "sourceName": "漫谈杂记",
       "title": "论我为什么不喜欢辩论赛——以及为什么私人辩论是更优解",
       "slug": "against-debate-competitions",
       "date": "2025-06-01",
@@ -144,9 +143,9 @@
         "辩论",
         "公共讨论"
       ],
-      "url": "https://github.com/frostseclusion/social-commentary/blob/main/posts/against-debate-competitions.md",
+      "url": "https://github.com/frostseclusion/ramblings-miscellany/blob/main/posts/against-debate-competitions.md",
       "path": "posts/against-debate-competitions.md",
-      "repo": "frostseclusion/social-commentary"
+      "repo": "frostseclusion/ramblings-miscellany"
     }
   ]
 }

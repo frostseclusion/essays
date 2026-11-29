@@ -2,9 +2,7 @@
 
 # 雪蘅的文集
 
-> 文艺评论、社会评论，以及还没有名字的那一类。
-
-这不是博客，是书架。文章按主题放在几个独立的仓库里，这里只负责把它们摆到一起。
+文章按主题分别放在几个独立的仓库里。这一页把各分册已发布的文章按日期汇总，只做目录和摘要。
 
 <!-- BEGIN:SHELF -->
 **共 9 篇（中文 6，英文 3） · 更新至 2026-11-19**
@@ -30,9 +28,9 @@
 - `2026-06-25` [华语乐坛：听众并不无辜](https://github.com/frostseclusion/arts-criticism/blob/main/posts/mandopop-the-audience-is-not-blameless.md) — 华语乐坛很糟糕，幸好听众也是。
 - `2024-10-01` [现代人音乐审美自救办法](https://github.com/frostseclusion/arts-criticism/blob/main/posts/how-to-save-your-musical-taste.md) — 想拯救自己的审美，多少年都来得及。
 
-#### 社会评论（1 篇）
+#### 漫谈杂记（1 篇）
 
-- `2025-06-01` [论我为什么不喜欢辩论赛——以及为什么私人辩论是更优解](https://github.com/frostseclusion/social-commentary/blob/main/posts/against-debate-competitions.md) — 在我高中毕业之前学校的辩论社解散了——我非常高兴。
+- `2025-06-01` [论我为什么不喜欢辩论赛——以及为什么私人辩论是更优解](https://github.com/frostseclusion/ramblings-miscellany/blob/main/posts/against-debate-competitions.md) — 在我高中毕业之前学校的辩论社解散了——我非常高兴。
 
 <!-- END:SHELF -->
 
@@ -41,7 +39,7 @@
 | 分册 | 仓库 |
 | --- | --- |
 | 文艺评论 | [arts-criticism](https://github.com/frostseclusion/arts-criticism) |
-| 社会评论 | [social-commentary](https://github.com/frostseclusion/social-commentary) |
+| 漫谈杂记 | [ramblings-miscellany](https://github.com/frostseclusion/ramblings-miscellany) |
 
 ## 这一页怎么来的
 
