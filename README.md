@@ -41,9 +41,11 @@
 | 文艺评论 | [arts-criticism](https://github.com/frostseclusion/arts-criticism) |
 | 漫谈杂记 | [ramblings-miscellany](https://github.com/frostseclusion/ramblings-miscellany) |
 
-## 这一页怎么来的
+## 关于
 
-这是我的文章总目录。平时按主题分放在几个分册里，这一页把它们按时间排在一起，最近写了什么一眼就能看到。
+这里是“雪蘅的文集”的总目录。文章按主题分放在几个独立的仓库里，本仓不保存原文，只汇总各分册已发布的篇目。
+
+上方目录按最近更新和所属分册列出全部文章，点击标题即可跳转到对应分册阅读。目录从各分册自动汇总，新文章会稍后出现在这里。
 
 ## 许可
 

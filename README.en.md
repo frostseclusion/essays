@@ -43,9 +43,11 @@ Posts are kept in separate repositories by theme. This page gathers the publishe
 | Arts criticism | [arts-criticism](https://github.com/frostseclusion/arts-criticism) |
 | Ramblings & Miscellany | [ramblings-miscellany](https://github.com/frostseclusion/ramblings-miscellany) |
 
-## How this page works
+## About
 
-This is an index of everything I’ve written. The posts live in separate volumes by subject; this page brings them together in date order, so it’s easy to see what’s new.
+This is the main index of *Frostseclusion’s Collected Essays*. The posts themselves live in separate repositories by subject; this repository holds no articles and only gathers the published pieces from each volume.
+
+The contents above list every post by most recent update and by volume. Click a title to open the original in its volume. The index is assembled automatically from the volumes, so a newly published post may take a little while to appear here.
 
 ## License
 
