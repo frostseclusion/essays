@@ -1,7 +1,7 @@
 name: rebuild-shelf
 
 # 书架不存文章，只负责把各文集仓的已发布文章汇总成一页。
-# 触发方式：定时（每天一次）+ 手动 + 各文集仓 push 后发 repository_dispatch。
+# 触发方式：定时（每天一次）+ 手动；也支持 repository_dispatch。
 
 on:
   schedule:
