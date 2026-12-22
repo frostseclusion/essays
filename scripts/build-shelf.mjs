@@ -1,14 +1,14 @@
 #!/usr/bin/env node
 /**
- * shelf 聚合器：把多个文集仓里的「已发布」文章汇总成一页书架 + 合并 RSS。
+ * shelf 聚合器：把多个文集仓里的「已发布」文章汇总成一页书架。
  *
- *   node scripts/build-shelf.mjs           # 生成 README.md / feed.xml / feeds/*.xml / shelf.json
+ *   node scripts/build-shelf.mjs           # 生成 README.md / README.en.md / shelf.json
  *   node scripts/build-shelf.mjs --check   # 只校验，不写文件（CI 用；有错则退出码 1）
  *
  * 零依赖。只解析 frontmatter 的 YAML 子集（标量、行内数组、true/false），
  * 因为规范本来就不允许复杂 YAML —— 复杂结构在 md 文章里只会变成负担。
  */
-import { readFile, writeFile, mkdir, readdir, stat } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
@@ -107,8 +107,6 @@ async function collectPosts(src) {
 
 /* ---------- 生成 ---------- */
 
-const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' };
-const xml = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ESC[c]);
 const ymd = (d) => new Date(d).toISOString().slice(0, 10);
 
 function postUrl(post, site) {
@@ -154,40 +152,6 @@ function renderShelf(posts, site, lang = 'zh') {
     lines.push('');
   }
   return lines.join('\n');
-}
-
-function renderFeed(posts, site, { title, selfUrl }) {
-  const sorted = posts
-    .filter((p) => p.date)
-    .sort((a, b) => (a.date < b.date ? 1 : -1))
-    .slice(0, 50);
-  const items = sorted
-    .map(
-      (p) => `    <item>
-      <title>${xml(p.title)}</title>
-      <link>${xml(postUrl(p, site))}</link>
-      <guid isPermaLink="true">${xml(postUrl(p, site))}</guid>
-      <pubDate>${new Date(p.date).toUTCString()}</pubDate>
-      <category>${xml(p.source.name)}</category>
-      <description>${xml(p.excerpt)}</description>
-    </item>`,
-    )
-    .join('\n');
-  // lastBuildDate 用最新文章的日期：用"现在"会让每次构建都产生 diff
-  const lastBuildLine = sorted[0]
-    ? `    <lastBuildDate>${new Date(sorted[0].date).toUTCString()}</lastBuildDate>\n`
-    : '';
-  return `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
-  <channel>
-    <title>${xml(title)}</title>
-    <link>${xml(site.baseUrl || (site.repo ? `https://github.com/${site.repo}` : ''))}</link>
-    <description>${xml(site.subtitle ?? '')}</description>
-    <language>${xml(site.language ?? 'zh-CN')}</language>
-${lastBuildLine}${items}
-  </channel>
-</rss>
-`;
 }
 
 /* ---------- main ---------- */
@@ -246,15 +210,6 @@ async function writeShelfReadme(file, lang) {
 await writeShelfReadme('README.md', 'zh');
 await writeShelfReadme('README.en.md', 'en');
 
-await writeFile(path.join(ROOT, 'feed.xml'), renderFeed(all, site, { title: site.title }));
-await mkdir(path.join(ROOT, 'feeds'), { recursive: true });
-for (const src of sources) {
-  const list = all.filter((p) => p.source.id === src.id);
-  await writeFile(
-    path.join(ROOT, 'feeds', `${src.id}.xml`),
-    renderFeed(list, site, { title: `${site.title} · ${src.name}` }),
-  );
-}
 const latest = all.filter((p) => p.date).sort((a, b) => (a.date < b.date ? 1 : -1))[0];
 await writeFile(
   path.join(ROOT, 'shelf.json'),
@@ -267,5 +222,5 @@ await writeFile(
 );
 
 const stale = all.filter((p) => p.status === 'retired').length;
-console.log(`\n✓ 已生成 README.md / README.en.md / feed.xml / feeds/*.xml / shelf.json（${all.length} 篇已发布${stale ? `，${stale} 篇已下架` : ''}）`);
+console.log(`\n✓ 已生成 README.md / README.en.md / shelf.json（${all.length} 篇已发布${stale ? `，${stale} 篇已下架` : ''}）`);
 if (errors.length) console.log(`  但有 ${errors.length} 条警告，见上。`);

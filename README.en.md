@@ -45,7 +45,7 @@ Posts are kept in separate repositories by theme. This page gathers the publishe
 
 ## How this page works
 
-It refreshes once a day: it reads every published post from each volume and lists titles and summaries by date. Editing that list by hand will be overwritten at the next refresh.
+This is an index of everything I’ve written. The posts live in separate volumes by subject; this page brings them together in date order, so it’s easy to see what’s new.
 
 ## License
 
