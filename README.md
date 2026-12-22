@@ -70,6 +70,8 @@
 
 完整条款在 [LICENSE](LICENSE)。脚本单独用 MIT，见 [scripts/LICENSE](scripts/LICENSE)。
 
+如有 CC 协议以外的使用需求，欢迎到 [Discussions](https://github.com/frostseclusion/essays/discussions) 的「授权咨询 / Licensing」分类发起讨论，向我说明用途。
+
 ## 讨论
 
 勘误、留言、想让我写什么，都在 [Discussions](https://github.com/frostseclusion/essays/discussions)。

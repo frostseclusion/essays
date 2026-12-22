@@ -72,6 +72,8 @@ The text here is licensed under [CC BY-NC-ND 4.0](LICENSE).
 
 Full terms in [LICENSE](LICENSE). Scripts are MIT-licensed. See [scripts/LICENSE](scripts/LICENSE).
 
+If you have a use in mind that isn’t covered by the CC license, please start a discussion under the “授权咨询 / Licensing” category in [Discussions](https://github.com/frostseclusion/essays/discussions) and explain what you have in mind.
+
 ## Discussion
 
 Errata, comments, and requests all live in [Discussions](https://github.com/frostseclusion/essays/discussions).
