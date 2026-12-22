@@ -51,6 +51,8 @@
 
 这里的文字按 [CC BY-NC-ND 4.0](LICENSE) 授权。
 
+如有 CC 协议以外的使用需求，欢迎到 [Discussions](https://github.com/frostseclusion/essays/discussions) 的「授权咨询 / Licensing」分类发起讨论，向我说明用途。
+
 **您可以自由地：**
 
 - 共享 — 在任何媒介以任何形式复制、发行本作品
@@ -70,8 +72,6 @@
 
 完整条款在 [LICENSE](LICENSE)。脚本单独用 MIT，见 [scripts/LICENSE](scripts/LICENSE)。
 
-如有 CC 协议以外的使用需求，欢迎到 [Discussions](https://github.com/frostseclusion/essays/discussions) 的「授权咨询 / Licensing」分类发起讨论，向我说明用途。
-
 ## 讨论
 
-勘误、留言、想让我写什么，都在 [Discussions](https://github.com/frostseclusion/essays/discussions)。
+勘误、留言、想让我写什么，以及授权咨询，都在 [Discussions](https://github.com/frostseclusion/essays/discussions)。
