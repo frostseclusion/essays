@@ -53,7 +53,7 @@ The contents above list every post by most recent update and by volume. Click a 
 
 The text here is licensed under [CC BY-NC-ND 4.0](LICENSE).
 
-If you have a use in mind that isn’t covered by the CC license (for example, commercial use, translation, or adaptation), please email [licensing-frostseclusion.divisive471@slmails.com](mailto:licensing-frostseclusion.divisive471@slmails.com) with the article title and intended use. This address is used solely for licensing inquiries. You are also welcome to start a public discussion under the “授权咨询 / Licensing” category in [Discussions](https://github.com/frostseclusion/essays/discussions).
+If you have a use in mind that isn’t covered by the CC license (for example, commercial use, translation, or adaptation), please email [licensing-frostseclusion.divisive471@slmails.com](mailto:licensing-frostseclusion.divisive471@slmails.com) with the article title and intended use; see the [licensing inquiry guide and template](https://github.com/frostseclusion/essays/discussions/3) for what to include. This address is used solely for licensing inquiries. You are also welcome to start a public discussion under the “授权咨询 / Licensing” category in [Discussions](https://github.com/frostseclusion/essays/discussions).
 
 **You are free to:**
 
